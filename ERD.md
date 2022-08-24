@@ -11,5 +11,5 @@ This is a ERD of project
 
 
 
-![database](https://user-images.githubusercontent.com/66711631/183940121-7ebc0474-38f7-49fe-bb63-4cfdfdfc2a2f.png)
+![erd drawio](https://user-images.githubusercontent.com/66711631/186311644-041b2094-ca91-4b66-a98b-1bd9379d086a.png)
  
