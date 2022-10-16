@@ -7,7 +7,7 @@ Req. | As | I want | So that... | Sprint
 2 | Administrator | To be able to manage account of all employee | I can create, edit, delete employee accounts. View employee account details |  
 3 | Administrator | To be able to manage the items and products available on the website | I can create, edit, and delete items and products on the website. See detailed information of those products |  
 4 | Administrator | To be able to manage the number of products sold in a week or a month | I can see the sales statistics for a period of time |  
-5 | Administrator | To be able to delete account user |   |  
+5 | Administrator | To be able to delete account user | I can delete account user  |  
 6 |   |   |   |  
 7 | Staff | To be able to view the list of products available on the website | I can search and view items on the website to help users oder faster |  
 8 | Staff | To be able to see the list of orders that the user placed | I can browse orders and view user details to pass on to another department for processing |  
